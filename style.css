@@ -1,0 +1,55 @@
+body{
+    margin:0;
+    height:100vh;
+    background:linear-gradient(#87CEEB,#4CAF50);
+    overflow:hidden;
+    font-family:Arial;
+}
+
+/* mensaje */
+
+.mensaje{
+    text-align:center;
+    margin-top:40px;
+    font-size:3rem;
+    color:yellow;
+    animation: brillo 2s infinite alternate;
+}
+
+@keyframes brillo{
+    from{
+        text-shadow:0 0 10px yellow;
+    }
+    to{
+        text-shadow:0 0 30px orange,0 0 50px yellow;
+    }
+}
+
+/* flores cayendo */
+
+.flores span{
+    position:absolute;
+    font-size:40px;
+    top:-50px;
+    animation: caer linear infinite;
+}
+
+/* posiciones */
+
+.flores span:nth-child(1){left:5%; animation-duration:6s;}
+.flores span:nth-child(2){left:15%; animation-duration:5s;}
+.flores span:nth-child(3){left:30%; animation-duration:7s;}
+.flores span:nth-child(4){left:45%; animation-duration:4s;}
+.flores span:nth-child(5){left:60%; animation-duration:6s;}
+.flores span:nth-child(6){left:75%; animation-duration:5s;}
+.flores span:nth-child(7){left:85%; animation-duration:7s;}
+.flores span:nth-child(8){left:95%; animation-duration:4s;}
+
+@keyframes caer{
+    0%{
+        transform:translateY(-100px) rotate(0deg);
+    }
+    100%{
+        transform:translateY(110vh) rotate(360deg);
+    }
+}
